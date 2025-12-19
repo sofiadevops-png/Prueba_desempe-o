@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+[class^="col"] {
+    width: 100%;
+    padding: 15px;
+}
+
+.col-lg-4 { width: 33.33%; }
+.col-lg-6 { width: 50%; }
+
+header {
+    padding: 20px 0;
+}
+
+.logo img {
+    max-width: 150px;
+}
+
+.nav-header ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-header a {
+    text-decoration: none;
+    color: #333;
+}
+
+.active a {
+    color: #4CAF4F;
+}
+
+.auth {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-login {
+    background: none;
+    border: none;
+    color: #4CAF4F;
+    cursor: pointer;
+}
+
+.btn-SignUp {
+    background: #4CAF4F;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.seccion1 {
+    background: #F5F7FA;
+    padding: 60px 0;
+}
+
+.content h2 {
+    font-size: 40px;
+}
+
+.green {
+    color: #4CAF4F;
+}
+
+.btn-primary {
+    margin-top: 15px;
+    background: #4CAF4F;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.imagen-main img {
+    width: 100%;
+}
+
+.title {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.botones {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.botones img {
+    margin-bottom: 10px;
+}
+
+.seccion3, .seccion5 {
+    padding: 60px 0;
+}
+
+.boton-learnMore {
+    margin-top: 15px;
+    background: #4CAF4F;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.seccion4 {
+    background: #F5F7FA;
+    padding: 60px 0;
+}
+
+.seccion6 {
+    background: #F5F7FA;
+    padding: 60px 0;
+}
+
+.seccion7 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    height: 30vh;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .col-lg-4, .col-lg-6 {
+        width: 100%;
+    }
+
+    .auth {
+        justify-content: center;
+        margin-top: 15px;
+    }
+}
+
+.titulo{
+    color: #4CAF4F;
+}
